@@ -15,7 +15,7 @@ Welcome to the myPlan wiki!
 ## 微服务1.0（目前的技术栈）
 spring boot、spring cloud、ELK、docker、kubernetes
 ## 微服务2.0（近期计划涉及的领域）
-Istio
+kubernetes、Istio
 
 # 数据
 mysql redis
